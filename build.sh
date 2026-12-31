@@ -4,11 +4,11 @@ set -x
 set -e
 
 WORKING_DIR=$(pwd)
-MUMBLE_TAG="v1.6.0-alpha2"
-MUMBLE_RELEASE="1.6.1001"
-MUMBLE_BUILD_NUMBER="1001"
-MUMBLE_ENV_TAG="2026-09"
-MUMBLE_ENV_NAME="mumble_env.x64-linux.9a25cab914"
+MUMBLE_TAG="v1.6.0-alpha3"
+MUMBLE_RELEASE="1.6.1069"
+MUMBLE_BUILD_NUMBER="1069"
+MUMBLE_ENV_TAG="2026-12"
+MUMBLE_ENV_NAME="mumble_env.x64-linux.5abbb23503"
 
 sudo apt-get -y update
 sudo apt-get -y upgrade
