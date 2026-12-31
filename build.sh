@@ -11,7 +11,6 @@ MUMBLE_ENV_TAG="2026-12"
 MUMBLE_ENV_NAME="mumble_env.x64-linux.5abbb23503"
 
 sudo apt-get -y update
-sudo apt-get -y upgrade
 
 # https://github.com/mumble-voip/mumble/blob/master/.github/actions/install-dependencies/install_ubuntu_static_x86_64.sh
 sudo apt-get -y install \
