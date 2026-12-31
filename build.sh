@@ -9,7 +9,6 @@ MUMBLE_BUILD_NUMBER="939"
 MUMBLE_ENV_TAG="2025-07_qt5"
 
 sudo apt-get -y update
-sudo apt-get -y upgrade
 
 # https://github.com/mumble-voip/mumble/blob/master/.github/actions/install-dependencies/install_ubuntu_static_x86_64.sh
 sudo apt-get -y install \
